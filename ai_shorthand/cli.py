@@ -17,6 +17,7 @@ from .layered_output import LayeredOutput, LayerConfig
 from .code_intelligence import CodeIntelligence, AIConfig
 from .parallel_indexer import ParallelIndexer, IndexConfig
 from .debug_intelligence import DebugIntelligence
+from .reasoning_assistant import reasoning as reasoning_command
 
 
 @click.group()
@@ -24,6 +25,10 @@ from .debug_intelligence import DebugIntelligence
 def main():
     """AI Shorthand Tool v2.0 - Compress codebases 10-20x with AI intelligence."""
     pass
+
+
+# Add reasoning assistant commands
+main.add_command(reasoning_command)
 
 
 @main.command()
@@ -490,7 +495,7 @@ def intelligence(directory, output, provider, model, parallel, verbose):
     start_time = time.time()
 
     # Index codebase
-    indexer = ParallelIndexer(IndexConfig(parallel=parallel))
+    indexer = ParallelIndexer(IndexConfig())
     files = indexer.discovery.find_files(Path(directory))
 
     if not files:

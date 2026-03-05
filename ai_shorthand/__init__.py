@@ -17,6 +17,7 @@ from .layered_output import LayeredOutput, LayerConfig
 from .code_intelligence import CodeIntelligence, AIConfig, CodeInsight, SemanticSummary
 from .parallel_indexer import ParallelIndexer, IndexConfig, CodebaseIndex
 from .debug_intelligence import DebugIntelligence, DebugSession, CodeSmell
+from .reasoning_assistant import reasoning as reasoning_assistant, generate_tot_template, generate_swarm_template
 
 __all__ = [
     # File Discovery
@@ -59,4 +60,9 @@ __all__ = [
     'DebugIntelligence',
     'DebugSession',
     'CodeSmell',
+    
+    # Reasoning Assistant (NEW in v2.1)
+    'reasoning_assistant',
+    'generate_tot_template',
+    'generate_swarm_template',
 ]
