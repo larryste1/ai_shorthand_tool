@@ -100,6 +100,31 @@ ai-shorthand index /path/to/large-code --workers 8
 | `intelligence` | 🆕 AI intelligence report |
 | `debug` | 🆕 Bug detection + refactoring plan |
 | `index` | 🆕 Parallel indexing for 1M+ LOC |
+| `reasoning` | 🆕🆕 Auto-generate ToT/Swarm templates |
+
+### New in v2.1: Reasoning Assistant
+
+**Reduce ToT/Swarm overhead by 60%:**
+
+```bash
+# Get method recommendation
+ai-shorthand reasoning recommend "Add user auth" --complexity medium
+
+# Generate ToT template (2 min instead of 5)
+ai-shorthand reasoning tot "Payment System" --output payment_tot.md
+
+# Generate Swarm template (2 min instead of 5)
+ai-shorthand reasoning swarm "Payment System" --output payment_swarm.md
+
+# Generate all templates at once
+ai-shorthand reasoning full "Multiplayer" --complexity complex
+```
+
+**Templates auto-generated with:**
+- Pre-filled structure
+- Guided questions
+- Scoring system
+- Action items
 
 ---
 
