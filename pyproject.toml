@@ -4,17 +4,25 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ai-shorthand-tool"
-version = "1.0.0"
-description = "AI-optimized code shorthand generator with pattern scanning"
+version = "2.1.0"
+description = "AI-powered codebase intelligence platform with ToT and Swarm reasoning"
 readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "MIT"}
 authors = [
-    {name = "Your Name", email = "your.email@example.com"}
+    {name = "Larry Stead", email = "larrystead@gmail.com"}
 ]
-keywords = ["code analysis", "AI", "compression", "duplication detection"]
+keywords = [
+    "code analysis",
+    "AI",
+    "compression",
+    "duplication detection",
+    "refactoring",
+    "Tree of Thoughts",
+    "code intelligence"
+]
 classifiers = [
-    "Development Status :: 1 - Planning",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
@@ -23,6 +31,8 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Software Development :: Code Generators",
 ]
 
 dependencies = [
@@ -37,9 +47,17 @@ dev = [
     "black>=23.0",
     "mypy>=1.0",
 ]
+ai = [
+    "requests>=2.28.0",
+]
 
 [project.scripts]
 ai-shorthand = "ai_shorthand.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/larryste1/ai_shorthand_tool"
+Repository = "https://github.com/larryste1/ai_shorthand_tool.git"
+Documentation = "https://github.com/larryste1/ai_shorthand_tool#readme"
 
 [tool.setuptools.packages.find]
 where = ["."]
